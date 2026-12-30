@@ -120,16 +120,6 @@
 
 ---
 
-<h2 align="center">🧊 3D Contribution Graph</h2>
-
-<div align="center">
-
-![3D Contributions](./profile-3d-contrib/profile-green-animate.svg)
-
-</div>
-
----
-
 <h2 align="center">📱 Networks</h2>
 
 <div align="center">
